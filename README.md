@@ -97,6 +97,13 @@ This project uses Laravel Queues (Database Driver) to process Excel uploads asyn
 php artisan test
 ```
 
+## 📚 API Documentation
+
+A Postman collection is available for testing the API endpoints:
+
+- **File**: `postman/inventory_tracker_api.json`
+- **Import**: Import this file into Postman to access pre-configured requests for `List Products` and `Upload Products`.
+
 ## 🛠 Tech Stack
 
 - **Backend**: Laravel 12, Eloquent Filter, `maatwebsite/excel`.
@@ -105,4 +112,4 @@ php artisan test
 
 ---
 
-Built with 💙 and ⚡ for high-performance inventory tracking.
+Developed by [Zaizainal.com](https://zaizainal.com)
